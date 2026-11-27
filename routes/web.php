@@ -20,10 +20,6 @@ use Illuminate\Support\Facades\Artisan;
 use App\Http\Controllers\DeleteAccountController;
 
 
-Route::get('/phpini', function (){
-    phpinfo();
-});
-
 Route::get('/', function () {
     return redirect()->route('login');
 });
