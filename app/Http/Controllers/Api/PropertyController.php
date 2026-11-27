@@ -459,7 +459,7 @@ class PropertyController extends Controller
     /**
      * Aplica horários do JSON da agenda personalizada
      */
-    private function applyScheduleFromJson(Property $property, array &$openingHours, array $allowedDays = null): void
+    private function applyScheduleFromJson(Property $property, array &$openingHours, ?array $allowedDays = null): void
     {
         if (!$property->agenda_personalizada) {
             return;
